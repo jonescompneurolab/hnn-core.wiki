@@ -15,7 +15,7 @@ contributor names for this release
 - merge the PR into master using SQUASH and merge ... the release PR should be a single commit
 
 # Test the software:
-- from your PR branch first run `pip install -e .` and then `make` and `make hml` inside the doc/ folder and assert that all runs without errors
+- from your PR branch first run `pip install -e .` and then `make` and `make html` inside the doc/ folder and assert that all runs without errors
     - inspect the built docs for errors
 
 # Prepare for pushing to pypi:
