@@ -20,7 +20,8 @@ contributor names for this release
 
 # Prepare for pushing to pypi:
 - run `pip install -U setuptools wheel twine` to prepare for building the dist
-- run `python setup.py sdist bdist_wheel` ... build the dist
+- `rm -rf hnn-core/hnn_core/mod/x86_64` to delete any pre-built mod files. They should not be distributed
+- run `python setup.py sdist` ... archive the dist for distribution
 - Upload to test-pypi:
     - upload to test-pypi `twine upload --repository-url https://test.pypi.org/legacy/ dist/*`
     - inspect it
