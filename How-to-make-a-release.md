@@ -13,6 +13,7 @@ contributor names for this release
     - manually add authors who have done a lot of work (reviewing, advising, ...) but don't show up in the shortlog because they did not submit PRs
     - Then order the names alphabetically and add to the last section of the version-to-be-released's changelog
 - merge the PR into master using SQUASH and merge ... the release PR should be a single commit
+- adjust `optimize_evoked.py` to `plot_optimize_evoked.py`
 
 # Test the software:
 - from your PR branch first run `pip install -e .` and then `make` and `make html` inside the doc/ folder and assert that all runs without errors
@@ -44,3 +45,4 @@ contributor names for this release
 - close milestone on GitHub
 - add `.dev0` to the version in `__init__.py`
 - add a `current` section to the changelog `whats_new.rst`
+- adjust `plot_optimize_evoked.py` to `optimize_evoked.py`
