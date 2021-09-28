@@ -5,7 +5,7 @@
 
 # Start a new PR, preparing a release:
 
-- edit version in `__init__.py` ... we use `X.X`, ... and `X.X.dev0` for development versions
+- edit version in `__init__.py` and `conf.py` ... we use `X.X`, ... and `X.X.dev0` for development versions
 - edit `whats_new.rst` according to the schema that was used for previous releases (changelog, bug, api)
     - for releases, we also add an authors section (this is not present for the "current" section)
     - run `git shortlog v0.1..HEAD --summary --numbered` (replace the version tag to the most recent version) to find 
