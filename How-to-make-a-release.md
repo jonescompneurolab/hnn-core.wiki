@@ -13,11 +13,11 @@ contributor names for this release
     - manually add authors who have done a lot of work (reviewing, advising, ...) but don't show up in the shortlog because they did not submit PRs
     - Then order the names alphabetically and add to the last section of the version-to-be-released's changelog
 - adjust `optimize_evoked.py` to `plot_optimize_evoked.py`
-- merge the PR into master using SQUASH and merge ... the release PR should be a single commit
 
 # Test the software:
 - from your PR branch first run `pip install -e .` and then `make` and `make html` inside the doc/ folder and assert that all runs without errors
     - inspect the built docs for errors
+- merge the PR into master using SQUASH and merge ... the release PR should be a single commit
 
 # Prepare for pushing to pypi:
 - run `pip install -U setuptools wheel twine` to prepare for building the dist
