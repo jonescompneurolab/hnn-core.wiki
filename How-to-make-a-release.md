@@ -35,8 +35,8 @@ contributor names for this release
 - push the `maint/0.2` branch to upstream 
 - Build the docs by running the command `$ make html` in the `doc/` folder of the `maint/0.2` branch or the `master` (they should both point to the same commit at this point). The output will be stored in `doc/_build/html`
 - on the `gh-pages` branch:
-    - add a new folder `v0.2` where you put the contents of `doc/_build/html`
-    - replace the contents of the `stable` folder with the contents of `doc/_build/html`
+    - add a new folder `v0.2` where you put the contents of `doc/_build/html` with `$ cp -r doc/_build/html/* v0.2/`
+    - replace the contents of the `stable` folder with the contents of `doc/_build/html` with `$ cp -r doc/_build/html/* stable/`
     - this is effectively duplicating the `doc/_build/html` contents, but that's okay, and we want that
     - push all of this, so that it's upstream in jonescompneurolab's `gh-pages` branch
 
