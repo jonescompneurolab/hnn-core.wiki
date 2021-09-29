@@ -31,11 +31,11 @@ contributor names for this release
         - the `-vvv` flag and `--no-cache-dir` flag might come in handy if it is not working as expected
 
 # Prepare stable docs:
-- from master, branch off a `maint/0.2` branch (or whatever the version-to-be-released is)
+- from master, branch off a `maint/0.3` branch (or whatever the version-to-be-released is)
 - push the `maint/0.2` branch to upstream 
-- Build the docs by running the command `$ make html` in the `doc/` folder of the `maint/0.2` branch or the `master` (they should both point to the same commit at this point). Copy the `doc/` directory and its contents to a location outside of the root `hnn-core/` directory. The output will be stored in `<outside_location>/doc/_build/html`
+- Build the docs by running the command `$ make html` in the `doc/` folder of the `maint/0.3` branch or the `master` (they should both point to the same commit at this point). Copy the `doc/` directory and its contents to a location outside of the root `hnn-core/` directory. The output will be stored in `<outside_location>/doc/_build/html`
 - on the `gh-pages` branch:
-    - add a new folder `v0.2` where you put the contents of `doc/_build/html` with `$ cp -r <outside_location>/doc/_build/html/* ~/hnn-core/v0.2/`
+    - add a new folder `v0.3` where you put the contents of `doc/_build/html` with `$ cp -r <outside_location>/doc/_build/html/* ~/hnn-core/v0.3/`
     - replace the contents of the `stable` folder with the contents of `doc/_build/html` with `$ cp -r <outside_location>/doc/_build/html/* ~/hnn-core/stable/`
     - this is effectively duplicating the `doc/_build/html` contents, but that's okay, and we want that
     - push all of this, so that it's upstream in jonescompneurolab's `gh-pages` branch
@@ -44,9 +44,9 @@ contributor names for this release
 - run `twine upload dist/*` to upload to pypi
 
 # Finalize the release:
-- make an annotated tag for the version: `git tag -a -m "v0.2" v0.2 upstream/master`
+- make an annotated tag for the version: `git tag -a -m "v0.3" v0.3 upstream/master`
 - push the tag to GitHub: `git push upstream v0.2`
-- use the GitHub feature "Releases" to make a new release on the newly pushed tag, e.g. `v0.2`. Use `v0.2` for all fields (version number, name, description), otherwise they get auto-populated with annoying things.
+- use the GitHub feature "Releases" to make a new release on the newly pushed tag, e.g. `v0.3`. Use `v0.3` for all fields (version number, name, description), otherwise they get auto-populated with annoying things.
 - close milestone on GitHub
 - add `.dev0` to the version in `__init__.py` and `conf.py`
 - add a `current` section to the changelog `whats_new.rst`
