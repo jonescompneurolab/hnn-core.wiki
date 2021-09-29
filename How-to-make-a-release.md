@@ -26,7 +26,7 @@ contributor names for this release
 - Upload to test-pypi:
     - upload to test-pypi `twine upload --repository-url https://test.pypi.org/legacy/ dist/*`
     - inspect it
-    - test it via `pip install --index-url https://test.pypi.org/simple/ hnn-core`
+    - test it via `pip install --extra-index-url https://test.pypi.org/simple/ hnn-core`
         - you might want to do this install in a separate environment
         - the `-vvv` flag and `--no-cache-dir` flag might come in handy if it is not working as expected
 
