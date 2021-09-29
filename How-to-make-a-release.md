@@ -48,6 +48,6 @@ contributor names for this release
 - push the tag to GitHub: `git push upstream v0.2`
 - use the GitHub feature "Releases" to make a new release on the newly pushed tag, e.g. `v0.2`. Use `v0.2` for all fields (version number, name, description), otherwise they get auto-populated with annoying things.
 - close milestone on GitHub
-- add `.dev0` to the version in `__init__.py`
+- add `.dev0` to the version in `__init__.py` and `conf.py`
 - add a `current` section to the changelog `whats_new.rst`
 - adjust `plot_optimize_evoked.py` to `optimize_evoked.py`
