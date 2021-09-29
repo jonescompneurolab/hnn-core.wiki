@@ -33,7 +33,7 @@ contributor names for this release
 # Prepare stable docs:
 - from master, branch off a `maint/0.3` branch (or whatever the version-to-be-released is)
 - push the `maint/0.3` branch to upstream 
-- Build the docs by running the command `$ make html` in the `doc/` folder of the `maint/0.3` branch or the `master` (they should both point to the same commit at this point). Copy the `doc/` directory and its contents to a location outside of the root `hnn-core/` directory. The output will be stored in `<outside_location>/doc/_build/html`
+- Build the docs by running the command `$ make html` in the `doc/` folder of the `maint/0.3` branch or the `master` (they should both point to the same commit at this point). Copy the `doc/` directory and its contents to a location outside of the root `~/hnn-core/` directory. The output will be stored in `<outside_location>/doc/_build/html`
 - on the `gh-pages` branch:
     - add a new folder `v0.3` where you put the contents of `doc/_build/html` with `$ cp -r <outside_location>/doc/_build/html/* ~/hnn-core/v0.3/`
     - replace the contents of the `stable` folder with the contents of `doc/_build/html` with `$ cp -r <outside_location>/doc/_build/html/* ~/hnn-core/stable/`
