@@ -32,7 +32,7 @@ contributor names for this release
 
 # Prepare stable docs:
 - from master, branch off a `maint/0.3` branch (or whatever the version-to-be-released is)
-- push the `maint/0.2` branch to upstream 
+- push the `maint/0.3` branch to upstream 
 - Build the docs by running the command `$ make html` in the `doc/` folder of the `maint/0.3` branch or the `master` (they should both point to the same commit at this point). Copy the `doc/` directory and its contents to a location outside of the root `hnn-core/` directory. The output will be stored in `<outside_location>/doc/_build/html`
 - on the `gh-pages` branch:
     - add a new folder `v0.3` where you put the contents of `doc/_build/html` with `$ cp -r <outside_location>/doc/_build/html/* ~/hnn-core/v0.3/`
@@ -45,7 +45,7 @@ contributor names for this release
 
 # Finalize the release:
 - make an annotated tag for the version: `git tag -a -m "v0.3" v0.3 upstream/master`
-- push the tag to GitHub: `git push upstream v0.2`
+- push the tag to GitHub: `git push upstream v0.3`
 - use the GitHub feature "Releases" to make a new release on the newly pushed tag, e.g. `v0.3`. Use `v0.3` for all fields (version number, name, description), otherwise they get auto-populated with annoying things.
 - close milestone on GitHub
 - add `.dev0` to the version in `__init__.py` and `conf.py`
