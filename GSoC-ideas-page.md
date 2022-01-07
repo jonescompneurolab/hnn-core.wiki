@@ -1,8 +1,9 @@
-# About HNN-core
+## About HNN-core
 
 Human Neocortical Neurosolver (HNN) is a software for interpreting macroscale MEG/EEG data using biophysically-detailed microcircuit simulations.
 
 IRC channel:
+
 Mailing list(s):
 
 # Project ideas
