@@ -1,3 +1,10 @@
+# About HNN-core
+
+Human Neocortical Neurosolver (HNN) is a software for interpreting macroscale MEG/EEG data using biophysically-detailed microcircuit simulations.
+
+IRC channel:
+Mailing list(s):
+
 # Project ideas
 
 ## 1. Build new GUI using ipywidgets
@@ -5,6 +12,10 @@
 ### Difficulty
 
 Medium
+
+### Skills
+
+Some experience in GUI development such as matplotlib or PySimpleGUI may be helpful but not necessary
 
 ### Possible mentors
 
