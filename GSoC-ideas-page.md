@@ -34,3 +34,5 @@ Start from: https://github.com/jonescompneurolab/hnn-core/pull/76
 * Build new GUI components based on identified weaknesses in new GUI including implementing dialog boxes for optimization, displaying waveforms from previous simulations
 * Writing tests for the GUI using "fake clicks" and incorporating them in continuous integration
 * Extra credit: Test GUI over remote cluster connection, incorporate new API elements in GUI such as viewing connectivity matrices and modifying connectivity
+
+![](https://user-images.githubusercontent.com/15852194/115123685-2df1ef00-9f8c-11eb-8f3b-663486466193.png)
