@@ -9,6 +9,7 @@ Mailing list(s): https://groups.google.com/g/hnnsolver
 ## Resources
 
 GUI tutorials: https://hnn.brown.edu/tutorials/
+
 Contributing guide: https://github.com/jonescompneurolab/hnn-core/blob/master/CONTRIBUTING.rst
 
 # Project ideas
