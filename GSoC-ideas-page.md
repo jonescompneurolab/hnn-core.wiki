@@ -22,7 +22,7 @@ Medium
 
 ### Skills
 
-Some experience in GUI development such as matplotlib or PySimpleGUI may be helpful but not necessary
+Some experience in GUI development such as matplotlib, ipywidgets or PySimpleGUI may be helpful but not necessary
 
 ### Possible mentors
 
