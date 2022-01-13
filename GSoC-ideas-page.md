@@ -1,6 +1,6 @@
 ## About HNN-core
 
-Human Neocortical Neurosolver (HNN) is a software for interpreting macroscale MEG/EEG data using biophysically-detailed microcircuit simulations.
+Human Neocortical Neurosolver (HNN) is a software for interpreting the neural origin of macroscale MEG/EEG data using biophysically-detailed microcircuit simulations.
 
 IRC channel:
 
@@ -30,13 +30,13 @@ Some experience in GUI development such as matplotlib, ipywidgets or PySimpleGUI
 
 ### Goal
 
-The aim of this project is to build a new GUI using the HNN-core API. The GUI should start from: https://github.com/jonescompneurolab/hnn-core/pull/76
+The aim of this project is to build a new GUI with the same functionality as the current HNN, using the HNN-core API and following best practices in open source software design. The GUI should start from: https://github.com/jonescompneurolab/hnn-core/pull/76
 
 ### Subgoals
 
 Start from: https://github.com/jonescompneurolab/hnn-core/pull/76
 
-* Run HNN-GUI tutorials with old as well as new GUI to identify which functionality is missing
+* Run HNN-GUI tutorials with old as well as new GUI to identify and implement functionality that missing 
 * Build new GUI components based on identified weaknesses in new GUI. This includes implementing dialog boxes for optimization, displaying waveforms from previous simulations
 * Write tests for the GUI using "fake clicks" and incorporate them in continuous integration
 * Extra credit: Test GUI over remote cluster connection, incorporate new API elements in GUI such as viewing connectivity matrices and modifying connectivity
