@@ -60,11 +60,15 @@ Some experience in neuroscience and Python.  Experience in simulating neural act
 
 ### Goal
 
-The aim of this project is to enhance HNN functionality with tools to simulate and visualize current source density (CSD) signals from the HNN neocortical model, beginning with the HNN-core API for simulating local field potential signals and following best practices in open source software design.
+The aim of this project is to enhance HNN functionality with tools to simulate and visualize current source density (CSD) signals from the HNN neocortical model, beginning with the HNN-core API for simulating local field potential signals (LFPs).
 
 ### Subgoals
 
-* Write tests for the CSD function using "fake clicks" and incorporate them in continuous integration
-* Run and document examples of use of the CSD tool following the current examples for simulation event relate potentials and low frequency rhythms. 
+Related issue: https://github.com/jonescompneurolab/hnn-core/issues/68
+
+* Run and document examples of use of the CSD tool following the current examples for simulation event relate potentials and low frequency rhythms
+* Write tests for the CSD function
 * Build local fields potential and CSD visualization into the next generation HNN GUI components using starting from https://github.com/jonescompneurolab/hnn-core/pull/76 based on identified weaknesses in new GUI. This includes implementing dialog boxes for optimization, displaying waveforms from previous simulations
 * Extra credit: Test CSD functionality over remote cluster connection, and begin implementation of comparison of simulated LFP/CSD to empirically recorded data. 
+
+![](https://user-images.githubusercontent.com/2258507/92477777-2e810680-f1af-11ea-827d-8ee5beaa019e.png)
