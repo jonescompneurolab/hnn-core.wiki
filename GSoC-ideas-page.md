@@ -66,6 +66,7 @@ The aim of this project is to enhance HNN functionality with tools to simulate a
 
 Related issue: https://github.com/jonescompneurolab/hnn-core/issues/68
 
+* Understand the [LFP example and code](https://jonescompneurolab.github.io/hnn-core/stable/auto_examples/howto/plot_record_extracellular_potentials.html#sphx-glr-auto-examples-howto-plot-record-extracellular-potentials-py)
 * Run and document examples of use of the CSD tool following the current examples for simulation event relate potentials and low frequency rhythms
 * Write tests for the CSD function
 * Build local fields potential and CSD visualization into the next generation HNN GUI components using starting from https://github.com/jonescompneurolab/hnn-core/pull/76 based on identified weaknesses in new GUI. This includes implementing dialog boxes for optimization, displaying waveforms from previous simulations
