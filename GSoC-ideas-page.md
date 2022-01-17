@@ -99,4 +99,4 @@ The current IO routines in HNN-core are fragmented as they were adapted from HNN
 * Develop a function to write and read from `Dipole` and `ExtracellularArray`. It should be able to handle multiple trials. The format should be standardized between the two objects as much as possible.
 * Develop a function to write and read `Network` object. It should be based on `hdf5` and use the [h5io](https://github.com/h5io/h5io) library.
 * Document each of the IO formats in an rst document and develop tests for each function.
-* Bonus: Write a reader to write `Network` object to [NeuroML format](https://neuroml.org/) and test that it can be loaded in [NetPyne](https://github.com/suny-downstate-medical-center/netpyne)
+* Bonus: Develop a function to write `Network` object to [NeuroML format](https://neuroml.org/) and test that it can be loaded in [NetPyne](https://github.com/suny-downstate-medical-center/netpyne)
