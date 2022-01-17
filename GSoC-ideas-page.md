@@ -74,3 +74,28 @@ Related issue: https://github.com/jonescompneurolab/hnn-core/issues/68
 * Bonus: Build local fields potential and CSD visualization into the next generation HNN GUI components in https://github.com/jonescompneurolab/hnn-core/pull/76. Begin implementation of comparison of simulated LFP/CSD to empirically recorded data. 
 
 ![](https://user-images.githubusercontent.com/2258507/92477777-2e810680-f1af-11ea-827d-8ee5beaa019e.png)
+
+## 3. Develop IO routines for HNN-core outputs
+
+### Difficulty
+
+Hard
+
+### Skills
+
+Python, some experience in neuroscience data analysis may be helpful
+
+### Possible mentors
+
+Ryan Thorpe
+
+### Goal
+
+The current IO routines in HNN-core are fragmented as they were adapted from HNN-GUI. The goal is to develop IO routines adapted from HNN-core objects
+
+### Subgoals
+
+* Develop a method to write `cell_response` object and read from it. It should be able to handle multiple trials.
+* Develop a function to write and read from `Dipole` and `ExtracellularArray`. It should be able to handle multiple trials.
+* Develop a function to write and read `Network` object. It should be based on `hdf5` and use the `h5io` library.
+* Bonus: Write a reader to write `Network` object to NeuroML format
