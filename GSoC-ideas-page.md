@@ -91,7 +91,7 @@ Python, some experience in neuroscience data analysis may be helpful
 
 ### Goal
 
-The current IO routines in HNN-core are fragmented as they were adapted from HNN-GUI. The goal is to develop IO routines adapted from HNN-core objects
+The current IO routines in HNN-core are fragmented as they were adapted from HNN-GUI. The goal is to develop IO routines adapted from HNN-core objects while maintaining backwards compatibility with HNN-GUI.
 
 ### Subgoals
 
