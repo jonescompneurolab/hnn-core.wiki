@@ -95,7 +95,7 @@ The current IO routines in HNN-core are fragmented as they were adapted from HNN
 
 ### Subgoals
 
-* Develop a method to write `cell_response` object and read from it. It should be able to handle multiple trials.
-* Develop a function to write and read from `Dipole` and `ExtracellularArray`. It should be able to handle multiple trials.
+* Develop a method to write `cell_response` object and read from it. It should be able to handle multiple trials and be able to plot rasters after reading from a saved file.
+* Develop a function to write and read from `Dipole` and `ExtracellularArray`. It should be able to handle multiple trials. The format should be standardized between the two objects as much as possible.
 * Develop a function to write and read `Network` object. It should be based on `hdf5` and use the [h5io](https://github.com/h5io/h5io) library.
 * Bonus: Write a reader to write `Network` object to [NeuroML format](https://neuroml.org/)
