@@ -87,7 +87,7 @@ Related issue: https://github.com/jonescompneurolab/hnn-core/issues/68
 
 ### Difficulty
 
-Hard
+Medium
 
 ### Duration
 
