@@ -21,6 +21,10 @@ Mailing list(s): https://groups.google.com/g/hnnsolver
 
 Medium
 
+### Duration
+
+350 hours (full time)
+
 ### Skills
 
 Some experience in GUI development such as matplotlib, ipywidgets or PySimpleGUI may be helpful but not necessary. Experience in neuroscience is also helpful but not required. 
@@ -51,6 +55,10 @@ Start from: https://github.com/jonescompneurolab/hnn-core/pull/76
 
 Medium
 
+### Duration
+
+350 hours (full time)
+
 ### Skills
 
 Some experience in neuroscience and Python.  Experience in simulating neural activity with NEURON is helpful but not required. 
@@ -80,6 +88,10 @@ Related issue: https://github.com/jonescompneurolab/hnn-core/issues/68
 ### Difficulty
 
 Hard
+
+### Duration
+
+350 hours (full time)
 
 ### Skills
 
