@@ -35,7 +35,7 @@ Some experience in GUI development such as matplotlib, ipywidgets or PySimpleGUI
 
 ### Goal
 
-The aim of this project is to build a new GUI with the same functionality as the current HNN, using the HNN-core API and following best practices in open source software design. The GUI should start from: https://github.com/jonescompneurolab/hnn-core/pull/76
+The aim of this project is to build a new GUI with the same functionality as the current HNN, using the HNN-core API and following best practices in open source software design.
 
 ### Subgoals
 
