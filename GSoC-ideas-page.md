@@ -10,7 +10,7 @@ Mailing list(s): https://groups.google.com/g/hnnsolver
 
 * [Overview of HNN Utility](https://hnn.brown.edu/)
 * [HNN-GUI tutorials](https://hnn.brown.edu/tutorials/)
-* [HNN-core command line tutorials and examples](https://jonescompneurolab.github.io/hnn-core/stable/auto_examples/index.html)
+* [HNN-core tutorials and examples](https://jonescompneurolab.github.io/hnn-core/stable/auto_examples/index.html)
 * [Contributing guide](https://github.com/jonescompneurolab/hnn-core/blob/master/CONTRIBUTING.rst)
 
 # Project ideas
