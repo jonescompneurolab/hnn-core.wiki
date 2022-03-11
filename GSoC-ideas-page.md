@@ -66,7 +66,7 @@ Some experience in neuroscience and Python.  Experience in simulating neural act
 
 ### Possible mentors
 
-[Nicholas Tolley](github.com/ntolley/), Stephanie Jones, [Mainak Jas](https://github.com/jasmainak), [Ryan Thorpe](github.com/rythorpe/)
+[Nicholas Tolley](https://github.com/ntolley/), Stephanie Jones, [Mainak Jas](https://github.com/jasmainak), [Ryan Thorpe](https://github.com/rythorpe/)
 
 ### Goal
 
@@ -100,7 +100,7 @@ Python, some experience in neuroscience data analysis may be helpful
 
 ### Possible mentors
 
-[Ryan Thorpe](github.com/rythorpe/), [Nicholas Tolley](github.com/ntolley/)
+[Ryan Thorpe](https://github.com/rythorpe/), [Nicholas Tolley](https://github.com/ntolley/)
 
 ### Goal
 
