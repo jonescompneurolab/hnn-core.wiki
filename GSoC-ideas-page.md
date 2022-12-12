@@ -37,20 +37,7 @@ Some experience in GUI development such as matplotlib, ipywidgets or PySimpleGUI
 
 The aim of this project is to build a new GUI with the same functionality as the current HNN, using the HNN-core API and following best practices in open source software design.
 
-### Subgoals
-
-Start from: https://github.com/jonescompneurolab/hnn-core/pull/76
-
-* Run HNN-GUI tutorials with old as well as new GUI to identify and implement functionality that missing 
-* Build new GUI components based on identified weaknesses in new GUI. This includes implementing dialog boxes for optimization, displaying waveforms from previous simulations
-* Write tests for the GUI using "fake clicks" and incorporate them in continuous integration
-* Update documentation using new GUI, potentially automating the process. See [#335](https://github.com/jonescompneurolab/hnn-core/issues/335)
-* Extra credit: Test GUI over remote cluster connection, incorporate new API elements in GUI such as viewing connectivity matrices and modifying connectivity
-
-![](https://user-images.githubusercontent.com/15852194/115123685-2df1ef00-9f8c-11eb-8f3b-663486466193.png)
-
-
-## 2. Implement methods to calculate and visualize current source density signals
+## 1. Implement methods to calculate and visualize current source density signals
 
 ### Difficulty
 
@@ -84,7 +71,7 @@ Related issue: https://github.com/jonescompneurolab/hnn-core/issues/68
 
 ![](https://user-images.githubusercontent.com/2258507/92477777-2e810680-f1af-11ea-827d-8ee5beaa019e.png)
 
-## 3. Develop IO routines for HNN-core outputs
+## 2. Develop IO routines for HNN-core outputs
 
 ### Difficulty
 
