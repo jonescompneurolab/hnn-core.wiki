@@ -15,28 +15,6 @@ Mailing list(s): https://groups.google.com/g/hnnsolver
 
 # Project ideas
 
-## 1. Build new GUI using ipywidgets
-
-### Difficulty
-
-Medium
-
-### Duration
-
-350 hours (full time)
-
-### Skills
-
-Some experience in GUI development such as matplotlib, ipywidgets or PySimpleGUI may be helpful but not necessary. Experience in neuroscience is also helpful but not required. 
-
-### Possible mentors
-
-[Mainak Jas](https://github.com/jasmainak), Stephanie Jones
-
-### Goal
-
-The aim of this project is to build a new GUI with the same functionality as the current HNN, using the HNN-core API and following best practices in open source software design.
-
 ## 1. Implement methods to calculate and visualize current source density signals
 
 ### Difficulty
