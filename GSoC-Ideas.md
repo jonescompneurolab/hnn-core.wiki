@@ -72,7 +72,7 @@ HNN-core currently lacks the ability to perform parameter optimization on rhythm
 ### Subgoals
 
 * Develop functions, `optimize_rhythmic` and `optimize_poisson`, that can be used to optimize the parameters associated with each of these drive types, respectively. Inspiration can be drawn from the current implementation of `optimized_evoked`, however, the optimization routines for rhythmic and poisson drives will not necessarily leverage the sequential design used for a sequence of evoked drives.
-* Consolidate the different optimization functions as much as possible, producing a clear API with minimal redundancies. This should also allow the user to constrain parameter ranges and run simple parameter sweeps by specifying or eliminated the optimization cost function.
+* Consolidate the different optimization functions as much as possible, producing a clear API with minimal redundancies. This should also allow the user to constrain parameter ranges and run simple parameter sweeps by specifying or eliminating the optimization cost function.
 * Create a function for visualizing the parameter changes pre-to-post optimization.
 * Document the optimization routines with examples and develop tests for each function.
 
