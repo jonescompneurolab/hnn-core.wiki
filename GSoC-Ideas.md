@@ -19,7 +19,7 @@ Mailing list(s): https://groups.google.com/g/hnnsolver
 
 ### Difficulty
 
-Medium
+Intermediate
 
 ### Duration
 
@@ -51,7 +51,7 @@ Related issues: https://github.com/jonescompneurolab/hnn-core/issues/465 https:/
 
 ### Difficulty
 
-Medium
+Intermediate
 
 ### Duration
 
