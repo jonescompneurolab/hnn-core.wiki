@@ -12,7 +12,7 @@
 contributor names for this release
     - manually add authors who have done a lot of work (reviewing, advising, ...) but don't show up in the shortlog because they did not submit PRs
     - Then order the names alphabetically and add to the last section of the version-to-be-released's changelog
-- adjust `optimize_evoked.py` to `plot_optimize_evoked.py`
+- adjust `optimize_evoked.py` to `plot_optimize_evoked.py` and update any URLs containing `dev` with stable.
 
 # Test the software:
 - from your PR branch first run `pip install -e .` and then `make` and `make html` inside the doc/ folder and assert that all runs without errors
@@ -26,9 +26,11 @@ contributor names for this release
 - Upload to test-pypi:
     - upload to test-pypi `twine upload --repository-url https://test.pypi.org/legacy/ dist/*`
     - inspect it
+    - Run `twine check` and make sure there are no errors
     - test it via `pip install --extra-index-url https://test.pypi.org/simple/ hnn-core[gui]`
         - you might want to do this install in a separate environment
         - the `-vvv` flag and `--no-cache-dir` flag might come in handy if it is not working as expected
+    - check that the README renders correctly on https://test.pypi.org/project/hnn-core/ 
 
 # Prepare stable docs:
 - from master, branch off a `maint/0.3` branch (or whatever the version-to-be-released is)
@@ -50,4 +52,4 @@ contributor names for this release
 - close milestone on GitHub
 - add `.dev0` to the version in `__init__.py` and `conf.py`
 - add a `current` section to the changelog `whats_new.rst`
-- adjust `plot_optimize_evoked.py` to `optimize_evoked.py`
+- adjust `plot_optimize_evoked.py` to `optimize_evoked.py` and update any URLs containing `stable` with `dev`
