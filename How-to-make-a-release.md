@@ -14,6 +14,7 @@ contributor names for this release
     - Then order the names alphabetically and add to the last section of the version-to-be-released's changelog
 - ~adjust `optimize_evoked.py` to `plot_optimize_evoked.py`~ (no longer building optimization examples for release docs)
 - update any URLs containing `dev` with `stable` in README.rst.
+- Update `hnn-core/doc/_templates/navbar.html` to include a link the version being released
 
 # Test the software:
 - from your PR branch first run `pip install -e .` and then `make` and `make html` inside the doc/ folder and assert that all runs without errors
