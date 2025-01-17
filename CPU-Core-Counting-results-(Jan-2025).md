@@ -72,7 +72,7 @@ _determine_cores_hwthreading(enable_hwthreading=False, sensible_default_cores=Tr
 
 ## Oscar HPC (Intel)
 
-## Windows (TBD)
+## Windows (AMD)
 
 - Please note that Windows is a special case, and as noted in the code for https://github.com/jonescompneurolab/hnn-core/pull/871 and elsewhere (such as https://github.com/jonescompneurolab/hnn-core/issues/589 ), MPI is not currently supported on Windows. This is why, in `_determine_cores_hwthreading`, I have forced off detection of hwthreading, even if it is present.
 - Hardware details:
