@@ -36,6 +36,20 @@ print(f"_determine_cores_hwthreading(enable_hwthreading=False, sensible_default_
 ```
 
 ## MacOS (Intel)
+- Hardware details:
+    - OS: MacOS 15.0.1
+    - CPU: 2.3 GHz Quad-Core Intel Core i5 (MacBook Pro 2018, so probably i5-8259U. 4 physical cores, 8 logical cores ("threads") via Intel Hyperthreading)
+
+- Test script output:
+```
+psutil.cpu_count(logical=True) = 8
+psutil.cpu_count(logical=False) = 4
+'Process' object has no attribute 'cpu_affinity'
+_determine_cores_hwthreading(enable_hwthreading=True, sensible_default_cores=False) = [8, True]
+_determine_cores_hwthreading(enable_hwthreading=False, sensible_default_cores=False) = [4, False]
+_determine_cores_hwthreading(enable_hwthreading=True, sensible_default_cores=True) = [7, True]
+_determine_cores_hwthreading(enable_hwthreading=False, sensible_default_cores=True) = [3, False]
+```
 
 ## MacOS (Apple Silicon)
 
