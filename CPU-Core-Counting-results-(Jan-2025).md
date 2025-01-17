@@ -69,6 +69,20 @@ _determine_cores_hwthreading(enable_hwthreading=False, sensible_default_cores=Tr
 ```
 
 ## Linux (Intel)
+- Hardware details:
+    - OS: Kubuntu 24.04
+    - CPU: Intel® Core™ i7-10710U CPU @ 1.10GHz (6 physical cores, has Intel Hyperthreading for 12 logical cores)
+- Test script output:
+```
+psutil.cpu_count(logical=True) = 12
+psutil.cpu_count(logical=False) = 6
+len(psutil.Process().cpu_affinity()) = 12
+_determine_cores_hwthreading(enable_hwthreading=True, sensible_default_cores=False) = [12, True]
+_determine_cores_hwthreading(enable_hwthreading=False, sensible_default_cores=False) = [6, False]
+_determine_cores_hwthreading(enable_hwthreading=True, sensible_default_cores=True) = [11, True]
+_determine_cores_hwthreading(enable_hwthreading=False, sensible_default_cores=True) = [5, False]
+```
+
 
 ## Oscar HPC (Intel)
 
