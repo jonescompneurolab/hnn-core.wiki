@@ -73,3 +73,18 @@ _determine_cores_hwthreading(enable_hwthreading=False, sensible_default_cores=Tr
 ## Oscar HPC (Intel)
 
 ## Windows (TBD)
+
+- Please note that Windows is a special case, and as noted in the code for https://github.com/jonescompneurolab/hnn-core/pull/871 and elsewhere (such as https://github.com/jonescompneurolab/hnn-core/issues/589 ), MPI is not currently supported on Windows. This is why, in `_determine_cores_hwthreading`, I have forced off detection of hwthreading, even if it is present.
+- Hardware details:
+    - OS: Windows 11 Home 23H2
+    - CPU: AMD Ryzen 7 7735HS with Radeon Graphics 3.20 GHz (Does have support for hardware threading, physical cores 8, logical cores 16).
+- Test script output:
+```
+psutil.cpu_count(logical=True) = 16
+psutil.cpu_count(logical=False) = 8
+len(psutil.Process().cpu_affinity()) = 16
+_determine_cores_hwthreading(enable_hwthreading=True, sensible_default_cores=False) = [8, False]
+_determine_cores_hwthreading(enable_hwthreading=False, sensible_default_cores=False) = [8, False]
+_determine_cores_hwthreading(enable_hwthreading=True, sensible_default_cores=True) = [7, False]
+_determine_cores_hwthreading(enable_hwthreading=False, sensible_default_cores=True) = [7, False]
+```
