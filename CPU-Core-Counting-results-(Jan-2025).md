@@ -1,4 +1,4 @@
-Here are results that illustrate the logic behind our new CPU core detection (including hardware-threading) and selection, based on #871, specifically this comment: https://github.com/jonescompneurolab/hnn-core/pull/871#issuecomment-2542373540 .
+Here are results that illustrate the logic behind our new CPU core detection (including hardware-threading) and selection, based on https://github.com/jonescompneurolab/hnn-core/pull/871 , specifically this comment: https://github.com/jonescompneurolab/hnn-core/pull/871#issuecomment-2542373540 .
 
 ## Test script
 
