@@ -39,6 +39,21 @@ print(f"_determine_cores_hwthreading(enable_hwthreading=False, sensible_default_
 
 ## MacOS (Apple Silicon)
 
+- Hardware details:
+    - OS: MacOS 15.2
+    - CPU: Apple M4 Pro (12 cores, no hardware-threading capability)
+
+- Test script output:
+```
+psutil.cpu_count(logical=True) = 12
+psutil.cpu_count(logical=False) = 12
+'Process' object has no attribute 'cpu_affinity'
+_determine_cores_hwthreading(enable_hwthreading=True, sensible_default_cores=False) = [12, False]
+_determine_cores_hwthreading(enable_hwthreading=False, sensible_default_cores=False) = [12, False]
+_determine_cores_hwthreading(enable_hwthreading=True, sensible_default_cores=True) = [11, False]
+_determine_cores_hwthreading(enable_hwthreading=False, sensible_default_cores=True) = [11, False]
+```
+
 ## Linux (Intel)
 
 ## Oscar HPC (Intel)
