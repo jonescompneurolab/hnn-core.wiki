@@ -86,6 +86,43 @@ _determine_cores_hwthreading(enable_hwthreading=False, sensible_default_cores=Tr
 
 ## Oscar HPC (Intel)
 
+- Hardware details:
+    - It varies, see https://docs.ccv.brown.edu/oscar/system-overview .
+
+- Test script output (login node, which you should not be running intensive simulations on):
+```
+psutil.cpu_count(logical=True) = 48
+psutil.cpu_count(logical=False) = 48
+len(psutil.Process().cpu_affinity()) = 48
+_determine_cores_hwthreading(enable_hwthreading=True, sensible_default_cores=False) = [48, False]
+_determine_cores_hwthreading(enable_hwthreading=False, sensible_default_cores=False) = [48, False]
+_determine_cores_hwthreading(enable_hwthreading=True, sensible_default_cores=True) = [12, False]
+_determine_cores_hwthreading(enable_hwthreading=False, sensible_default_cores=True) = [12, False]
+```
+
+- Test script output for allocation via `salloc --nodes=1 --ntasks-per-node=4 --time=10` (note that only the Affinity core count is accurate with respect to our allocation, and what we should use vs Logical or Physical):
+```
+psutil.cpu_count(logical=True) = 24
+psutil.cpu_count(logical=False) = 24
+len(psutil.Process().cpu_affinity()) = 4
+_determine_cores_hwthreading(enable_hwthreading=True, sensible_default_cores=False) = [4, False]
+_determine_cores_hwthreading(enable_hwthreading=False, sensible_default_cores=False) = [4, False]
+_determine_cores_hwthreading(enable_hwthreading=True, sensible_default_cores=True) = [3, False]
+_determine_cores_hwthreading(enable_hwthreading=False, sensible_default_cores=True) = [3, False]
+```
+
+- Test script output for allocation via `salloc --nodes=2 --ntasks-per-node=4 --time=10` (note that our current core detection does NOT detect available cores *across Oscar nodes*. This has likely always been true.):
+```
+psutil.cpu_count(logical=True) = 24
+psutil.cpu_count(logical=False) = 24
+len(psutil.Process().cpu_affinity()) = 4
+_determine_cores_hwthreading(enable_hwthreading=True, sensible_default_cores=False) = [4, False]
+_determine_cores_hwthreading(enable_hwthreading=False, sensible_default_cores=False) = [4, False]
+_determine_cores_hwthreading(enable_hwthreading=True, sensible_default_cores=True) = [3, False]
+_determine_cores_hwthreading(enable_hwthreading=False, sensible_default_cores=True) = [3, False]
+```
+
+
 ## Windows (AMD)
 
 - Please note that Windows is a special case, and as noted in the code for https://github.com/jonescompneurolab/hnn-core/pull/871 and elsewhere (such as https://github.com/jonescompneurolab/hnn-core/issues/589 ), MPI is not currently supported on Windows. This is why, in `_determine_cores_hwthreading`, I have forced off detection of hwthreading, even if it is present.
