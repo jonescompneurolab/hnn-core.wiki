@@ -60,7 +60,6 @@ The current codebase for HNN-core frequently assumes that the model Network bein
 ### Difficulty
 
 Intermediate
-[TODO possibly advanced?]
 
 ### Duration
 
