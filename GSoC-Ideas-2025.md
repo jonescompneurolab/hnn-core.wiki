@@ -1,21 +1,23 @@
 ## About HNN-core
 
-Human Neocortical Neurosolver (HNN) is a software for interpreting the neural origin of macroscale magneto-/electro-encephalography (MEG/EEG) data using biophysically-detailed microcircuit simulations. HNN can be run through a user-friendly graphical user interface or through a Python interface HNN-core. 
+Human Neocortical Neurosolver (HNN) is a software for interpreting the neural origin of macroscale magneto-/electro-encephalography (MEG/EEG) data using biophysically-detailed microcircuit simulations. HNN-core can be run through a user-friendly graphical user interface (GUI) or through a Python API as a library.
 
-IRC channel: https://gitter.im/jonescompneurolab/hnn-core
-
-Mailing list(s): https://groups.google.com/g/hnnsolver
+Discussion Forum: https://github.com/jonescompneurolab/hnn-core/discussions
 
 ## Resources
 
-* [Overview of HNN Utility](https://hnn.brown.edu/)
-* [HNN-GUI tutorials](https://hnn.brown.edu/tutorials/)
-* [HNN-core tutorials and examples](https://jonescompneurolab.github.io/hnn-core/stable/auto_examples/index.html)
-* [Contributing guide](https://github.com/jonescompneurolab/hnn-core/blob/master/CONTRIBUTING.rst)
+- [Overview of HNN Utility](https://hnn.brown.edu/)
+- [HNN-GUI tutorials](https://hnn.brown.edu/tutorials/) [TODO Nick and Dylan, should we instead link to the newer "coreGUI" tutorials?]
+- [HNN-core tutorials and examples](https://jonescompneurolab.github.io/hnn-core/stable/auto_examples/index.html)
+- [Contributing guide](https://jonescompneurolab.github.io/hnn-core/stable/contributing.html)
+
+------------
 
 # Project ideas
 
-## 1. Develop API for new cell types
+------------
+
+## 1. Develop Python API for new cell types in HNN-core network models
 
 ### Difficulty
 
@@ -25,36 +27,39 @@ Intermediate
 
 350 hours (full time)
 
-### Skills
+### Skills needed
 
-Python, some experience in neuroscience data analysis may be helpful
+- Experience with Python programming
+- Experience with Git version control
+- Optional: Experience with Pytest or software testing
+- Optional: Experience in neuroscience data analysis
 
 ### Possible mentors
 
-[Ryan Thorpe](https://github.com/rythorpe/), [Nicholas Tolley](https://github.com/ntolley/)
+[Austin Soplata](https://github.com/asoplata), [Dylan S. Daniels](https://github.com/dylansdaniels), [Nicholas Tolley](https://github.com/ntolley/)
 
 ### Goal
 
-The current IO routines in HNN-core are fragmented as they were adapted from HNN-GUI. The goal is to develop IO routines adapted from HNN-core objects while maintaining backwards compatibility with HNN-GUI.
+The current codebase for HNN-core frequently assumes that the model Network being simulated is extremely similar to the default model. For example, this includes using explicit "cell type" names which are hard-coded in the codebase, such as "L5_pyramidal". HNN-core needs to be refactored such that it can support additional or alternative cell type names and characteristics, while still supporting the default model use-case.
 
 ### Subgoals
 
-* Develop a method to write `cell_response` object and read from it. It should be able to handle multiple trials and be able to plot rasters after reading from a saved file.
-* Develop a function to write and read from `Dipole` and `ExtracellularArray`. It should be able to handle multiple trials. The format should be standardized between the two objects as much as possible.
-* Develop a function to write and read `Network` object. It should be based on `hdf5` and use the [h5io](https://github.com/h5io/h5io) library.
-* Document each of the IO formats in an rst document and develop tests for each function.
-* Bonus: Develop a function to write `Network` object to [NeuroML format](https://neuroml.org/) and test that it can be loaded in [NetPyne](https://github.com/suny-downstate-medical-center/netpyne)
+- Identify and refactor any code that assumes cell types have given names, or are given such names.
+- identify and refactor any code that assumes cell types of a given length (such as the canonical 4).
+- Identify what are the minimum attributes needed for simulation if a user wants to introduce a new celltype, and help write guiding documentation for it.
+- Identify if the standard network configuration format requires upgrading to support more generic cell type characteristics.
 
-Related issues: 
-* https://github.com/jonescompneurolab/hnn-core/issues/465 
-* https://github.com/jonescompneurolab/hnn-core/issues/341
-* https://github.com/jonescompneurolab/hnn-core/issues/374
+### Related issues:
+- https://github.com/jonescompneurolab/hnn-core/issues/972
 
-## 2. Multi-network simulations
+------------
+
+## 2. Develop Python API for multi-network simulations in HNN-core
 
 ### Difficulty
 
 Intermediate
+[TODO possibly advanced?]
 
 ### Duration
 
@@ -62,26 +67,25 @@ Intermediate
 
 ### Skills
 
-Python, some experience in neuroscience data analysis may be helpful
+- Experience with Python programming
+- Experience with Git version control
+- Optional: Experience with Pytest or software testing
+- Optional: Experience in neuroscience data analysis
 
 ### Possible mentors
 
-[Ryan Thorpe](https://github.com/rythorpe/), [Nicholas Tolley](https://github.com/ntolley/)
+[Austin Soplata](https://github.com/asoplata), [Dylan S. Daniels](https://github.com/dylansdaniels), [Nicholas Tolley](https://github.com/ntolley/)
 
 ### Goal
 
-The current IO routines in HNN-core are fragmented as they were adapted from HNN-GUI. The goal is to develop IO routines adapted from HNN-core objects while maintaining backwards compatibility with HNN-GUI.
+The current codebase for HNN-core assumes that only one model Network is being simulated at a time. However, there is strong scientific motivation for simulating multiple distinct cortical networks which interact with each other (such as primary sensory cortex versus an association cortex). HNN-core needs the ability to create multiple distinct networks, create connections both within and *between* networks, and simulate them all.
 
 ### Subgoals
 
-* Develop a method to write `cell_response` object and read from it. It should be able to handle multiple trials and be able to plot rasters after reading from a saved file.
-* Develop a function to write and read from `Dipole` and `ExtracellularArray`. It should be able to handle multiple trials. The format should be standardized between the two objects as much as possible.
-* Develop a function to write and read `Network` object. It should be based on `hdf5` and use the [h5io](https://github.com/h5io/h5io) library.
-* Document each of the IO formats in an rst document and develop tests for each function.
-* Bonus: Develop a function to write `Network` object to [NeuroML format](https://neuroml.org/) and test that it can be loaded in [NetPyne](https://github.com/suny-downstate-medical-center/netpyne)
+- Develop the `Network` API to be able to add long-term connections to other `Network` objects.
+- Develop the fundamental simulation API to support multiple networks, including `Dipole` etc. output tied to each individual network.
+- Develop existing or new analysis and plotting functions for analyzing the output of multiple networks, including inter-network communication.
 
-Related issues: 
-* https://github.com/jonescompneurolab/hnn-core/issues/465 
-* https://github.com/jonescompneurolab/hnn-core/issues/341
-* https://github.com/jonescompneurolab/hnn-core/issues/374
+### Related issues:
+- TODO: Nick and Dylan, I only looked briefly but couldn't find any issues that address this.
 
