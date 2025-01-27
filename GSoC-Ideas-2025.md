@@ -36,7 +36,7 @@ Intermediate
 
 ### Possible mentors
 
-[Austin Soplata](https://github.com/asoplata), [Dylan S. Daniels](https://github.com/dylansdaniels), [Nicholas Tolley](https://github.com/ntolley/)
+[Austin Soplata](https://github.com/asoplata), [Dylan S. Daniels](https://github.com/dylansdaniels), [Nicholas Tolley](https://github.com/ntolley/), [Katharina Duecker](https://github.com/katduecker)
 
 ### Goal
 
