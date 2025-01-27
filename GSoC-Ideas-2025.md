@@ -46,7 +46,7 @@ The current codebase for HNN-core frequently assumes that the model Network bein
 
 - Identify and refactor any code that assumes cell types have given names, or are given such names.
     - For example: Change the implementation of basket and pyramidal cells in `cells_default.py` such that cells can be created more dynamically.
-- identify and refactor any code that assumes cell types of a given length (such as the canonical 4).
+- Identify and refactor any code that assumes cell types of a given length (such as the canonical 4).
 - Identify what are the minimum attributes needed for simulation if a user wants to introduce a new celltype, and help write guiding documentation for it.
 - Identify if the standard network configuration format requires upgrading to support more generic cell type characteristics.
 
