@@ -15,7 +15,7 @@ Mailing list(s): https://groups.google.com/g/hnnsolver
 
 # Project ideas
 
-## 1. Develop IO routines for HNN-core outputs
+## 1. Develop API for new cell types
 
 ### Difficulty
 
@@ -49,3 +49,39 @@ Related issues:
 * https://github.com/jonescompneurolab/hnn-core/issues/465 
 * https://github.com/jonescompneurolab/hnn-core/issues/341
 * https://github.com/jonescompneurolab/hnn-core/issues/374
+
+## 2. Multi-network simulations
+
+### Difficulty
+
+Intermediate
+
+### Duration
+
+350 hours (full time)
+
+### Skills
+
+Python, some experience in neuroscience data analysis may be helpful
+
+### Possible mentors
+
+[Ryan Thorpe](https://github.com/rythorpe/), [Nicholas Tolley](https://github.com/ntolley/)
+
+### Goal
+
+The current IO routines in HNN-core are fragmented as they were adapted from HNN-GUI. The goal is to develop IO routines adapted from HNN-core objects while maintaining backwards compatibility with HNN-GUI.
+
+### Subgoals
+
+* Develop a method to write `cell_response` object and read from it. It should be able to handle multiple trials and be able to plot rasters after reading from a saved file.
+* Develop a function to write and read from `Dipole` and `ExtracellularArray`. It should be able to handle multiple trials. The format should be standardized between the two objects as much as possible.
+* Develop a function to write and read `Network` object. It should be based on `hdf5` and use the [h5io](https://github.com/h5io/h5io) library.
+* Document each of the IO formats in an rst document and develop tests for each function.
+* Bonus: Develop a function to write `Network` object to [NeuroML format](https://neuroml.org/) and test that it can be loaded in [NetPyne](https://github.com/suny-downstate-medical-center/netpyne)
+
+Related issues: 
+* https://github.com/jonescompneurolab/hnn-core/issues/465 
+* https://github.com/jonescompneurolab/hnn-core/issues/341
+* https://github.com/jonescompneurolab/hnn-core/issues/374
+
