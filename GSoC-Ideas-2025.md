@@ -7,7 +7,6 @@ Discussion Forum: https://github.com/jonescompneurolab/hnn-core/discussions
 ## Resources
 
 - [Overview of HNN Utility](https://hnn.brown.edu/)
-- [HNN-GUI tutorials](https://hnn.brown.edu/tutorials/) [TODO Nick and Dylan, should we instead link to the newer "coreGUI" tutorials?]
 - [HNN-core tutorials and examples](https://jonescompneurolab.github.io/hnn-core/stable/auto_examples/index.html)
 - [Contributing guide](https://jonescompneurolab.github.io/hnn-core/stable/contributing.html)
 
