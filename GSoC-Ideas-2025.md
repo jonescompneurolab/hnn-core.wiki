@@ -40,11 +40,12 @@ Intermediate
 
 ### Goal
 
-The current codebase for HNN-core frequently assumes that the model Network being simulated is extremely similar to the default model. For example, this includes using explicit "cell type" names which are hard-coded in the codebase, such as "L5_pyramidal". HNN-core needs to be refactored such that it can support additional or alternative cell type names and characteristics, while still supporting the default model use-case.
+The current codebase for HNN-core frequently assumes that the model Network being simulated is extremely similar to the default model. For example, this includes using explicit "cell type" names which are hard-coded in the codebase, such as "L5_pyramidal". HNN-core needs to be refactored such that it can support additional or alternative cell type names and characteristics, while still supporting the default model use-case. The project also involves the implementation of a newly developed network such that it can be used with HNN-core.
 
 ### Subgoals
 
 - Identify and refactor any code that assumes cell types have given names, or are given such names.
+    - For example: Change the implementation of basket and pyramidal cells in `cells_default.py` such that cells can be created more dynamically.
 - identify and refactor any code that assumes cell types of a given length (such as the canonical 4).
 - Identify what are the minimum attributes needed for simulation if a user wants to introduce a new celltype, and help write guiding documentation for it.
 - Identify if the standard network configuration format requires upgrading to support more generic cell type characteristics.
