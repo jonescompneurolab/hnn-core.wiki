@@ -49,33 +49,3 @@ Related issues:
 * https://github.com/jonescompneurolab/hnn-core/issues/465 
 * https://github.com/jonescompneurolab/hnn-core/issues/341
 * https://github.com/jonescompneurolab/hnn-core/issues/374
-## 2. Generalize parameter optimization routines
-
-### Difficulty
-
-Intermediate
-
-### Duration
-
-350 hours (full time)
-
-### Skills
-
-Python, some experience in neuroscience data analysis may be helpful
-
-### Possible mentors
-
-[Ryan Thorpe](https://github.com/rythorpe/), [Nicholas Tolley](https://github.com/ntolley/), [Mainak Jas](https://github.com/jasmainak)
-
-### Goal
-
-HNN-core currently lacks the ability to perform parameter optimization on rhythmic/bursty and poisson drive configurations. The goal is to add this functionality and generalize the optimization routine to encompass all types of exogenous drive parameters that are used to configure model simulation outputs. 
-
-### Subgoals
-
-* Develop functions, `optimize_rhythmic` and `optimize_poisson`, that can be used to optimize the parameters associated with each of these drive types, respectively. Inspiration can be drawn from the current implementation of `optimized_evoked`, however, the optimization routines for rhythmic and poisson drives will not necessarily leverage the sequential design used for a sequence of evoked drives.
-* Consolidate the different optimization functions as much as possible, producing a clear API with minimal redundancies. This should also allow the user to constrain parameter ranges and run simple parameter sweeps by specifying or eliminating the optimization cost function.
-* Create a function for visualizing the parameter changes pre-to-post optimization.
-* Document the optimization routines with examples and develop tests for each function.
-
-Related issues: https://github.com/jonescompneurolab/hnn-core/issues/140 https://github.com/jonescompneurolab/hnn-core/issues/176 https://github.com/jonescompneurolab/hnn-core/issues/423 https://github.com/jonescompneurolab/hnn-core/issues/466 https://github.com/jonescompneurolab/hnn-core/issues/567
