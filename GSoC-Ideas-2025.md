@@ -49,6 +49,13 @@ The current codebase for HNN-core frequently assumes that the model Network bein
 - Identify what are the minimum attributes needed for simulation if a user wants to introduce a new celltype, and help write guiding documentation for it.
 - Identify if the standard network configuration format requires upgrading to support more generic cell type characteristics.
 
+### Tech keywords:
+- Python
+- computational neuroscience
+- open-source
+- simulation
+- neuron
+
 ### Related issues:
 - https://github.com/jonescompneurolab/hnn-core/issues/972
 
@@ -84,6 +91,13 @@ The current codebase for HNN-core assumes that only one model Network is being s
 - Develop the `Network` API to be able to add long-term connections to other `Network` objects.
 - Develop the fundamental simulation API to support multiple networks, including `Dipole` etc. output tied to each individual network.
 - Develop existing or new analysis and plotting functions for analyzing the output of multiple networks, including inter-network communication.
+
+### Tech keywords:
+- Python
+- computational neuroscience
+- open-source
+- simulation
+- neuron
 
 ### Related issues:
 - TODO: Nick and Dylan, I only looked briefly but couldn't find any issues that address this.
