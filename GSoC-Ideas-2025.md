@@ -6,7 +6,7 @@ Discussion Forum: https://github.com/jonescompneurolab/hnn-core/discussions
 
 ## Resources
 
-- [Overview of HNN Utility](https://hnn.brown.edu/)
+- [Official website of HNN software](https://hnn.brown.edu/)
 - [HNN-core tutorials and examples](https://jonescompneurolab.github.io/hnn-core/stable/auto_examples/index.html)
 - [Contributing guide](https://jonescompneurolab.github.io/hnn-core/stable/contributing.html)
 
