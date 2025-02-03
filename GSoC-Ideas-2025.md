@@ -88,7 +88,7 @@ The current codebase for HNN-core assumes that only one model Network is being s
 
 ### Subgoals
 
-- Develop the `Network` API to be able to add long-term connections to other `Network` objects.
+- Develop the `Network` API to be able to add long-range connections to other `Network` objects.
 - Develop the fundamental simulation API to support multiple networks, including `Dipole` etc. output tied to each individual network.
 - Develop existing or new analysis and plotting functions for analyzing the output of multiple networks, including inter-network communication.
 
