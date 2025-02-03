@@ -98,7 +98,3 @@ The current codebase for HNN-core assumes that only one model Network is being s
 - open-source
 - simulation
 - neuron
-
-### Related issues:
-- TODO: Nick and Dylan, I only looked briefly but couldn't find any issues that address this.
-
