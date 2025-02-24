@@ -1,3 +1,5 @@
+HNN-Core's GSoC program is administered through the INCF. For updates to the INCF GSoC program, [click here](https://neurostars.org/c/gsoc/5).
+
 ## About HNN-core
 
 Human Neocortical Neurosolver (HNN) is a software for interpreting the neural origin of macroscale magneto-/electro-encephalography (MEG/EEG) data using biophysically-detailed microcircuit simulations. HNN-core can be run through a user-friendly graphical user interface (GUI) or through a Python API as a library.
