@@ -1,1 +1,21 @@
-asdf
+HNN-Core's GSoC program is administered through the TODO organization.
+
+## About HNN-core
+
+Human Neocortical Neurosolver (HNN) is a software for interpreting the neural origin of macroscale magneto-/electro-encephalography (MEG/EEG) data using biophysically-detailed microcircuit simulations. HNN-core can be run through a user-friendly graphical user interface (GUI) or through a Python API as a library.
+
+Discussion Forum: https://github.com/jonescompneurolab/hnn-core/discussions
+
+## Resources
+
+- [Official website of HNN software](https://hnn.brown.edu/)
+- [HNN Textbook website, with tutorials and examples](https://jonescompneurolab.github.io/textbook/content/preface.html)
+- [Contributing guide](https://jonescompneurolab.github.io/hnn-core/stable/contributing.html)
+
+------------
+
+# Project ideas (Tentative)
+
+------------
+
+- Maybe better MNE cross-compatibility in terms of the API? E.g. "What file formats and data formats can be successfully exported from MNE into HNN? How does one analyze data from MNE? What are the constraints and limitations (e.g. single trials) on MNE data that HNN currently requires?" See https://github.com/jonescompneurolab/hnn-core/issues/325#issuecomment-3288013430
