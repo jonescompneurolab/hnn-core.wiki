@@ -1,3 +1,7 @@
+DEPRECATED: The following guide is left in its original form as of 2024-08-15, but is considered out-of-date. The most recent guide can be [found at the Developer Portal here](https://jonescompneurolab.github.io/hnn-core/dev/how_to_create_releases.html). This guide is left as-is for both historical reasons, and because these are (...probably) the steps that were used for new releases prior to v0.4.
+
+------
+
 # Before making a release:
 
 - Make sure all milestones are achieved or migrated to the next version
