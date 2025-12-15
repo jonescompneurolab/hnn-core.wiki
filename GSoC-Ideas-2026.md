@@ -19,3 +19,7 @@ Discussion Forum: https://github.com/jonescompneurolab/hnn-core/discussions
 ------------
 
 - Maybe better MNE cross-compatibility in terms of the API? E.g. "What file formats and data formats can be successfully exported from MNE into HNN? How does one analyze data from MNE? What are the constraints and limitations (e.g. single trials) on MNE data that HNN currently requires?" See https://github.com/jonescompneurolab/hnn-core/issues/325#issuecomment-3288013430
+
+- Further enhancements (features and refactoring) for Optimization?
+
+- Test suite refactor?
