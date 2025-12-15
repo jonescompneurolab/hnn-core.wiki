@@ -22,4 +22,4 @@ Discussion Forum: https://github.com/jonescompneurolab/hnn-core/discussions
 
 - Further enhancements (features and refactoring) for Optimization?
 
-- Test suite refactor?
+- Test suite refactor, like #1118 ?
