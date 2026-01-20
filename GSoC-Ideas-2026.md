@@ -22,7 +22,7 @@ Discussion Forum: https://github.com/jonescompneurolab/hnn-core/discussions
 
 - Further enhancements (features and refactoring) for Optimization?
 KD: I believe there is a problem with different optimizations runs with the same value leading to different solutions,
-i.e. sometimes the optimization gets stuck and sometimes it doesn't. I have been told there are solutions for this... would have to look into feasibility of those..
+i.e. sometimes the optimization gets stuck and sometimes it doesn't. I have been told there are solutions for this... would have to look into feasibility of those for HNN and scope for project..
 
 - Test suite refactor, like https://github.com/jonescompneurolab/hnn-core/issues/1118 ?
 
