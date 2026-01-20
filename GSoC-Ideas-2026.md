@@ -21,6 +21,8 @@ Discussion Forum: https://github.com/jonescompneurolab/hnn-core/discussions
 - Maybe better MNE cross-compatibility in terms of the API? E.g. "What file formats and data formats can be successfully exported from MNE into HNN? How does one analyze data from MNE? What are the constraints and limitations (e.g. single trials) on MNE data that HNN currently requires?" See https://github.com/jonescompneurolab/hnn-core/issues/325#issuecomment-3288013430
 
 - Further enhancements (features and refactoring) for Optimization?
+KD: I believe there is a problem with different optimizations runs with the same value leading to different solutions,
+i.e. sometimes the optimization gets stuck and sometimes it doesn't. I have been told there are solutions for this... would have to look into feasibility of those..
 
 - Test suite refactor, like https://github.com/jonescompneurolab/hnn-core/issues/1118 ?
 
