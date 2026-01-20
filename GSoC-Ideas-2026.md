@@ -23,3 +23,6 @@ Discussion Forum: https://github.com/jonescompneurolab/hnn-core/discussions
 - Further enhancements (features and refactoring) for Optimization?
 
 - Test suite refactor, like https://github.com/jonescompneurolab/hnn-core/issues/1118 ?
+
+- Implementation of inverse CSD method to estimate CSD (as alternative to calculating CSD from LFP estimated by point or line source approximation. https://www.sciencedirect.com/science/article/pii/S0165027005004541?via%3Dihub#fig1)
+This is a project for someone who is interested in learning the physics and math behind our code. This method has been implemented in other open source software such as LFPy https://github.com/LFPy/LFPy
